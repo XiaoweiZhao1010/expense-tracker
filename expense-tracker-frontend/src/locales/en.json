@@ -1,0 +1,13 @@
+{
+  "title": "Expense Tracker",
+  "item": "Item",
+  "amount": "Amount",
+  "category": "Category",
+  "add": "Add",
+  "update": "Update",
+  "edit": "Edit",
+  "delete": "Delete",
+  "cancel": "Cancel",
+  "sum": "Total",
+  "$": "$"
+}

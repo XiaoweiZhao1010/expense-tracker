@@ -1,0 +1,13 @@
+{
+  "title": "记账本",
+  "item": "项目",
+  "amount": "金额",
+  "category": "类别",
+  "add": "添加",
+  "update": "更新",
+  "cancel": "取消",
+  "edit": "编辑",
+  "delete": "删除",
+  "sum": "总计",
+  "$": "￥"
+}
